@@ -1,0 +1,12 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+TheBaseHomeCoffee/build/
+TheBaseHomeCoffee/build_dir/
+TheBaseHomeCoffee/TheBaseHomeCoffee/GoogleService-Info.plist
+
+# Firebase
+.firebaserc
